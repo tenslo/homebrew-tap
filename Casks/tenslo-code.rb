@@ -1,10 +1,11 @@
 # frozen_string_literal: true
 
 cask "tenslo-code" do
-  version "0.2.76"
-  sha256 "aa8953c253013e3b007191a7dfe9b4658b0151caaae5768935719b397f5e1ade"
+  version "0.2.78"
+  sha256 "8aaef7701a69842f2ac86502b4e81fee8321b90366c979c225295f1c443b8238"
 
-  url "https://github.com/tenslo/tenslo-code-releases/releases/download/v#{version}/Tenslo.Code-#{version}-arm64.dmg"
+  url "https://github.com/tenslo/tenslo-code-releases/releases/download/v#{version}/Tenslo.Code-#{version}-arm64.dmg",
+      verified: "github.com/tenslo/tenslo-code-releases/"
   name "Tenslo Code"
   desc "Development environment for parallel coding agents on git worktrees"
   homepage "https://tenslo.com/code"
