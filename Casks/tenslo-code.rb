@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "tenslo-code" do
-  version "0.2.90"
-  sha256 "d4f4bb38c47b473812424e7153ef5442a21ca2d5c775f52efbe0ef9b18b08206"
+  version "0.2.91"
+  sha256 "8e3f374f37f4775887484e18d3aeba1c13afc017d134e08216b65118d22fc536"
 
   url "https://github.com/tenslo/tenslo-code-releases/releases/download/v#{version}/Tenslo.Code-#{version}-arm64.dmg",
       verified: "github.com/tenslo/tenslo-code-releases/"
